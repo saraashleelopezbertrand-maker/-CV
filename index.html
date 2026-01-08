@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sara Ashlee López Bertrand | Portafolio</title>
+ 
+  <!-- Fuente -->
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+ 
+  <!-- CSS -->
+<link rel="stylesheet" href="CSS.css">
+ 
+  <meta name="description" content="Portafolio profesional de diseño multimedia de Sara Ashlee López Bertrand">
+</head>
+ 
+<body>
+ 
+  <!-- ================= HEADER ================= -->
+<header class="header">
+<nav class="nav container">
+<a href="#inicio" class="nav__logo">Sara Ashlee</a>
+ 
+      <button class="nav__toggle" aria-label="Abrir menú">
+        ☰
+</button>
+ 
+      <ul class="nav__menu">
+<li><a href="#inicio" class="nav__link">Inicio</a></li>
+<li><a href="#personal" class="nav__link">Sobre mí</a></li>
+<li><a href="#educacion" class="nav__link">Educación</a></li>
+<li><a href="#contacto" class="nav__link">Contacto</a></li>
+</ul>
+</nav>
+</header>
+ 
+  <!-- ================= HERO ================= -->
+<main id="inicio" class="hero section">
+<div class="hero__content container animate">
+ 
+      <div class="hero__text">
+<h1 class="hero__title">Sara Ashlee López Bertrand</h1>
+<h2 class="hero__subtitle">Lic. en Diseño Multimedia</h2>
+ 
+        <div class="hero__buttons">
+<a href="#" class="btn btn--primary">Ver portafolio</a>
+<a href="#" class="btn btn--secondary">Descargar CV PDF</a>
+</div>
+</div>
+ 
+      <!-- FOTO PERFIL -->
+<div class="hero__image">
+<div class="hero__photo">
+<img src="Foto.jpg" alt="Foto de Sara Ashlee López Bertrand">
+</div>
+</div>
+ 
+    </div>
+</main>
+ 
+  <!-- ================= SOBRE MÍ ================= -->
+<section id="personal" class="section personal">
+<div class="container animate">
+<h2 class="section__title">Sobre mí</h2>
+ 
+      <p class="personal__text">
+        Soy una persona trabajadora, organizada y responsable. Experta en crear conceptos
+        visuales desde cero, desarrollando ilustraciones, estilos artísticos, guiones y piezas
+        audiovisuales completas. Me caracteriza la atención al detalle y la capacidad de llevar
+        un proyecto creativo de principio a fin.
+</p>
+</div>
+</section>
+ 
+  <!-- ================= EDUCACIÓN ================= -->
+<section id="educacion" class="section education">
+<div class="container animate">
+<h2 class="section__title">Educación</h2>
+ 
+      <article class="education__item">
+<h3 class="education__degree">Licenciatura en Diseño Multimedia</h3>
+<p class="education__school">Universidad del Valle de México</p>
+<span class="education__date">2022 – En curso</span>
+</article>
+ 
+      <article class="education__item">
+<h3 class="education__degree">Carrera Técnica en Diseño Gráfico</h3>
+<p class="education__school">Universidad de Matehuala (UM)</p>
+<span class="education__date">2020 – 2022</span>
+</article>
+</div>
+</section>
+ 
+  <!-- ================= CONTACTO ================= -->
+<section id="contacto" class="section contact">
+<div class="container animate">
+<h2 class="section__title">Contacto</h2>
+ 
+      <ul class="contact__list">
+<li>📞 488-123-62-15</li>
+<li>✉️ saraashleelopez@gmail.com</li>
+<li>📍 San Luis Potosí, México</li>
+</ul>
+</div>
+</section>
+ 
+  <!-- ================= FOOTER ================= -->
+<footer class="footer">
+<p>© 2026 Sara Ashlee López Bertrand</p>
+</footer>
+ 
+</body>
+</html>
+
+<script>
+    /* ================= MENÚ HAMBURGUESA ================= */
+const toggle = document.querySelector('.nav__toggle');
+const menu = document.querySelector('.nav__menu');
+ 
+toggle.addEventListener('click', () => {
+  menu.classList.toggle('active');
+});
+ 
+/* ================= ANIMACIONES SCROLL ================= */
+const elements = document.querySelectorAll('.animate');
+ 
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.2 });
+ 
+elements.forEach(el => observer.observe(el));
+</script>
